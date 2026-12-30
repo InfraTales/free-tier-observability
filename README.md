@@ -88,6 +88,19 @@ npm run destroy
 
 The stack deletes the table and the log group with it. Delete anything you created by hand.
 
+## Part of the $0 / always-free series
+
+Six InfraTales repos that each stay inside an AWS always-free allowance (allowances are account-wide, so running several together shares them — see each repo's `docs/cost.md`):
+
+- [lambda-always-free-api](https://github.com/InfraTales/lambda-always-free-api)
+- [aws-zero-spend-guardrails](https://github.com/InfraTales/aws-zero-spend-guardrails)
+- [free-scheduled-workflows](https://github.com/InfraTales/free-scheduled-workflows)
+- [free-tier-observability](https://github.com/InfraTales/free-tier-observability)
+- [dynamodb-always-free-design](https://github.com/InfraTales/dynamodb-always-free-design)
+- [cognito-free-auth](https://github.com/InfraTales/cognito-free-auth)
+
+More production-AI-on-AWS work: [rahulladumor.com](https://rahulladumor.com) · [InfraTales on GitHub](https://github.com/InfraTales)
+
 ---
 
 Created by Rahul Ladumor / InfraTales, under the MIT-0 license
